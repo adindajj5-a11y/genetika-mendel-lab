@@ -1,0 +1,1 @@
+# genetika-mendel-lab
